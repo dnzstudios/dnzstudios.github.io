@@ -3,38 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dnz Studios</title>
+<title>DNZ Studios</title>
+<meta name="description" content="DNZ Studios: Türkiye'den küçük, komik mobil oyunlar.">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:title" content="DNZ Studios">
+<meta property="og:description" content="Türkiye'den küçük, komik mobil oyunlar.">
+<meta property="og:image" content="https://dnzstudios.github.io/kapak.jpg">
 <style>
-  :root { color-scheme: light dark; --bg: #faf7f2; --fg: #2a1d14; --muted: #6b5b4e; --accent: #b4471c; --card: #fff; --line: #e6dccf; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #15100c; --fg: #f2e9df; --muted: #b3a291; --accent: #ffb347; --card: #1f1812; --line: #3a2e24; } }
+  :root { --bg: #070a1c; --card: #10163a; --line: #24306a; --fg: #eef2ff; --muted: #9aa6d8; --blue: #4d8dff; --glow: #2f6bff; --fez: #e2412f; }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
-  h1 { font-size: 2rem; margin: 0 0 4px; }
-  .muted { color: var(--muted); margin: 0 0 32px; }
-  .game { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
-  .game img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
-  .game h2 { font-size: 1.15rem; margin: 0 0 4px; }
-  .game p { margin: 0 0 6px; color: var(--muted); }
-  a { color: var(--accent); }
-  footer { margin-top: 40px; color: var(--muted); font-size: .9rem; }
+  .hero { position: relative; aspect-ratio: 16 / 9; max-height: 78vh; width: 100%; background: #070a1c url("kapak.jpg") center / cover no-repeat; }
+  .hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 30%; background: linear-gradient(transparent, var(--bg)); }
+  .hero h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  main { max-width: 760px; margin: 0 auto; padding: 8px 20px 56px; position: relative; }
+  .tag { text-align: center; color: var(--muted); font-size: 1.1rem; margin: 0 0 36px; }
+  h2 { font-size: .85rem; letter-spacing: .2em; text-transform: uppercase; color: var(--blue); margin: 0 0 14px; }
+  .game { display: flex; gap: 18px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px; box-shadow: 0 0 40px rgba(47,107,255,.12); }
+  .game img { width: 84px; height: 84px; border-radius: 20px; flex: none; }
+  .game h3 { font-size: 1.2rem; margin: 0 0 4px; }
+  .game p { margin: 0 0 8px; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: .95rem; }
+  a { color: var(--blue); }
+  .soon { margin-top: 6px; font-size: .85rem; color: var(--muted); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: .9rem; }
+  footer img { width: 36px; height: 36px; border-radius: 50%; }
+  @media (max-width: 520px) { .game { flex-direction: column; text-align: center; } .links { justify-content: center; } }
 </style>
 </head>
 <body>
+<header class="hero" role="img" aria-label="DNZ Studios logosu: ay üzerinde oturan, fesli ve oyun kollu baykuş">
+  <h1>DNZ Studios</h1>
+</header>
 <main>
-  <h1>Dnz Studios</h1>
-  <p class="muted">Küçük, komik mobil oyunlar.</p>
+  <p class="tag">Türkiye'den küçük, komik mobil oyunlar. Geceleri yapılır, her yerde oynanır.</p>
 
+  <h2>Oyunlar</h2>
   <div class="game">
     <img src="icon.png" alt="Hamam Böceği Operasyonda simgesi">
     <div>
-      <h2>Hamam Böceği Operasyonda</h2>
+      <h3>Hamam Böceği Operasyonda</h3>
       <p>Ev sahibi uyurken kırıntıları kap, terlikten kaç, ışık yanınca saklan!</p>
-      <a href="privacy/">Gizlilik politikası / Privacy policy</a>
+      <div class="links">
+        <a href="privacy/">Gizlilik politikası</a>
+        <a href="privacy/#en">Privacy policy</a>
+      </div>
+      <div class="soon">Yakında Google Play'de.</div>
     </div>
   </div>
 
-  <footer>İletişim: <a href="mailto:dmdgamestudio@gmail.com">dmdgamestudio@gmail.com</a></footer>
+  <footer>
+    <img src="logo.png" alt="">
+    <span>© 2026 DNZ Studios · <a href="mailto:dmdgamestudio@gmail.com">dmdgamestudio@gmail.com</a></span>
+  </footer>
 </main>
 </body>
 </html>
